@@ -1,8 +1,4 @@
-Flask[async]
-requests
-aiohttp
-googleapis-common-protos
-pycryptodome
-protobuf
-Werkzeug
-gunicorn
+fastapi
+telethon
+cloudinary
+psycopg2-binary
