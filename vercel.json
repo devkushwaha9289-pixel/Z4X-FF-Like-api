@@ -1,9 +1,7 @@
 {
-"builds": [
-{ "src": "index.py", "use": "@vercel/python" }
-],
-"routes": [
-{ "src": "/(.*)", "dest": "index.py" }
-],
-"regions": ["bom1"]
+  "functions": {
+    "api/index.py": {
+      "runtime": "python3.9"
+    }
+  }
 }
